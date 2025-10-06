@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #0066cc;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 15px 30px;
+      gap: 40px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Container */
+    .container {
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    /* Tabel */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    table th {
+      background: #0099ff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+  <div class="nav-left">Dashboard Admin</div>
+  <div class="nav-center">Kelola Produk</div>
+  <div class="nav-right">Kelola User</div>
+</nav>
+
+<style>
+  .navbar {
+    display: flex;
+    justify-content: space-between; /* kiri & kanan otomatis */
+    align-items: center;
+    background: #007bff; /* contoh warna */
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .nav-left {
+    flex: 1;
+    text-align: left;
+  }
+
+  .nav-center {
+    flex: 1;
+    text-align: center;
+  }
+
+  .nav-right {
+    flex: 1;
+    text-align: right;
+  }
+</style>
+
+
+ 
+  <div class="container" id="dashboard">
+    <h2>Panel Admin</h2>
+
+  
+    <h3 id="produk">Yang Tersedia</h3>
+    <table>
+      <tr>
+        <th>NO</th>
+        <th>Nama Produk</th>
+        <th>Harga</th>
+        <th>Kategori</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>TV SUMSANG</td>
+        <td>Rp 10.000.000</td>
+        <td>SMART TV</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>TV LIPHIPS</td>
+        <td>Rp 9.000.000</td>
+        <td>SMART TV</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>TV TRONOPYL</td>
+        <td>Rp 7.000.000</td>
+        <td>SMART TV</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>KULKAS SPAHR</td>
+        <td>Rp 8.000.000</td>
+        <td>KULKAS</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>KULKAS GL</td>
+        <td>Rp 24.000.000</td>
+        <td>KULKAS</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>KULKAS SUMSANG</td>
+        <td>Rp 27.000.000</td>
+        <td>KULKAS</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>MESIN CUCI BATOSHI</td>
+        <td>Rp 4.000.000</td>
+        <td>MESIN CUCI</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>MESIN CUCI SUMSANG</td>
+        <td>Rp 7.000.000</td>
+        <td>MESIN CUCI</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td>MESIN CUCI SPAHR</td>
+        <td>Rp 6.000.000</td>
+        <td>MESIN CUCI</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>LENOVO LOQ</td>
+        <td>Rp 14.000.000</td>
+        <td>LAPTOP</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>ACER NITRO</td>
+        <td>Rp 12.000.000</td>
+        <td>LAPTOP</td>
+      </tr>
+      <tr>
+        <td>12</td>
+        <td>ASUS TUF</td>
+        <td>Rp 10.000.000</td>
+        <td>LAPTOP</td>
+      </tr>
+      <tr>
+        <td>13</td>
+        <td>HP SUMSANG</td>
+        <td>Rp 24.000.000</td>
+        <td>HANDPHONE</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td>HP IPHONE</td>
+        <td>Rp 26.000.000</td>
+        <td>HANDPHONE</td>
+      </tr>
+      <tr>
+        <td>15</td>
+        <td>HP ROG</td>
+        <td>Rp 23.000.000</td>
+        <td>HANDPHONE</td>
+      </tr>
+    </table>
+
+    
+    <h3 id="user">Yang Mau Beli (yang ada duitnya)</h3>
+    <table>
+      <tr>
+        <th>NO</th>
+        <th>Nama Pelanggan</th>
+        <th>Pesanan</th>
+        <th>Username</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Budi</td>
+        <td>TV SUMSANG</td>
+        <td>@hampirgila</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Juda Berduit</td>
+        <td>LENOVO LOQ</td>
+        <td>@orangkaya</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Ghibran</td>
+        <td>HP IPHONE</td>
+        <td>@komtingniboss</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Budiono Siregar</td>
+        <td>HP SUMSANG</td>
+        <td>@kapallaut</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Reynald</td>
+        <td>KULKAS SUMSANG</td>
+        <td>@belommandi</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Viter</td>
+        <td>MESIN CUCI SPAHR</td>
+        <td>@wakilkomting</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Gigi</td>
+        <td>HP ROG</td>
+        <td>@cukurukuk</td>
+      </tr>
+    </table>
+  </div>
+
+</body>
+</html>
